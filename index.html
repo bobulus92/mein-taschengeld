@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mein Taschengeld</title>
+<meta name="description" content="Taschengeld selbst eintragen, sparen und sehen, wohin das Geld geht. Ohne Konto, ohne Werbung, Daten bleiben auf dem Gerät.">
+<meta name="theme-color" content="#0e7c7b">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app" aria-live="polite"></main>
+<nav class="bottom" id="bottomnav" aria-label="Hauptnavigation" hidden>
+  <button type="button" data-nav="home"><span class="ico" aria-hidden="true"></span>Start</button>
+  <button type="button" data-nav="review"><span class="ico" aria-hidden="true"></span>Rückblick</button>
+  <span class="plus-wrap"><button type="button" class="plus" data-nav="entry" aria-label="Eintragen">+</button></span>
+  <button type="button" data-nav="history"><span class="ico" aria-hidden="true"></span>Verlauf</button>
+  <button type="button" data-nav="more"><span class="ico" aria-hidden="true"></span>Mehr</button>
+</nav>
+<div class="toast" id="toast" role="status"></div>
+<dialog id="modal"></dialog>
+<script src="logic.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
